@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+td_packages/
+*.toe
+*.toe.autosave
+.env
+dist/
+build/
+*.egg-info/
